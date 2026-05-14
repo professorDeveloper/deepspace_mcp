@@ -1,0 +1,117 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e8]: B
+          - generic [ref=e9]: Biznex
+        - navigation [ref=e10]:
+          - generic [ref=e11]:
+            - button "Dashboard" [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e18]: Dashboard
+            - button "Orders" [ref=e19]:
+              - img [ref=e20]
+              - generic [ref=e23]: Orders
+            - button "Kitchen" [active] [ref=e24]:
+              - img [ref=e25]
+              - generic [ref=e27]: Kitchen
+            - button "Inventory" [ref=e28]:
+              - img [ref=e29]
+              - generic [ref=e33]: Inventory
+            - button "Inter-Store Transfer" [ref=e34]:
+              - img [ref=e35]
+              - generic [ref=e38]: Inter-Store Transfer
+            - button "Menu" [ref=e39]:
+              - img [ref=e40]
+              - generic [ref=e45]: Menu
+            - button "Finance" [ref=e46]:
+              - img [ref=e47]
+              - generic [ref=e49]: Finance
+            - button "Staff" [ref=e50]:
+              - img [ref=e51]
+              - generic [ref=e56]: Staff
+            - button "Tables" [ref=e57]:
+              - img [ref=e58]
+              - generic [ref=e63]: Tables
+            - button "Reservations" [ref=e64]:
+              - img [ref=e65]
+              - generic [ref=e67]: Reservations
+            - button "Customers" [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e73]: Customers
+            - button "Integrations" [ref=e74]:
+              - img [ref=e75]
+              - generic [ref=e79]: Integrations
+            - button "Settings" [ref=e80]:
+              - img [ref=e81]
+              - generic [ref=e84]: Settings
+        - generic [ref=e86]: © 2026 Biznex
+      - generic [ref=e87]:
+        - banner [ref=e88]:
+          - button "Sergeli restaurant" [ref=e276]:
+            - generic [ref=e92]: Sergeli restaurant
+            - img
+          - generic [ref=e93]:
+            - link "Ilovalar" [ref=e94] [cursor=pointer]:
+              - /url: /
+              - img [ref=e95]
+            - button [ref=e100]:
+              - img [ref=e101]
+            - button "SU Sardor Umarov Branch Manager" [ref=e277]:
+              - generic [ref=e107]: SU
+              - generic [ref=e108]:
+                - generic [ref=e109]: Sardor Umarov
+                - generic [ref=e278]: Branch Manager
+              - img [ref=e110]
+        - generic [ref=e3540]:
+          - generic [ref=e3542]:
+            - generic [ref=e3543]:
+              - heading "Kitchen Management" [level=1] [ref=e3544]:
+                - img [ref=e3545]
+                - text: Kitchen Management
+              - paragraph [ref=e3547]: Oshxona stansiyalari va monitoring
+            - generic [ref=e3548]:
+              - button "Export" [ref=e3549]:
+                - img
+                - text: Export
+              - button "Add Station" [ref=e3550]:
+                - img
+                - text: Add Station
+          - generic [ref=e3551]:
+            - generic [ref=e3552]:
+              - generic [ref=e3553]:
+                - paragraph [ref=e3554]: Active Stations
+                - img [ref=e3555]
+              - paragraph [ref=e3557]: "1"
+              - paragraph [ref=e3558]: of 1 total
+            - generic [ref=e3559]:
+              - generic [ref=e3560]:
+                - paragraph [ref=e3561]: Active Orders
+                - img [ref=e3562]
+              - paragraph [ref=e3567]: "1"
+              - paragraph [ref=e3568]: in kitchen queue
+          - generic [ref=e3569]:
+            - tablist [ref=e3570]:
+              - tab "Stations" [selected] [ref=e3571]
+              - tab "Routing" [ref=e3572]
+              - tab "Settings" [ref=e3573]
+              - tab "Monitor" [ref=e3574]
+              - tab "Analytics" [ref=e3575]
+            - tabpanel "Stations" [ref=e3576]:
+              - generic [ref=e3577]:
+                - img [ref=e3578]
+                - textbox "Search stations..." [ref=e3581]
+              - generic [ref=e3584] [cursor=pointer]:
+                - generic [ref=e3585]:
+                  - img [ref=e3587]
+                  - generic [ref=e3590]:
+                    - heading "Main Hot Kitchen" [level=3] [ref=e3591]
+                    - generic [ref=e3592]: ACTIVE
+                - generic [ref=e3593]:
+                  - button [ref=e3594]:
+                    - img
+                  - button [ref=e3595]:
+                    - img
+    - region "Notifications alt+T"
+  - generic [ref=e381]: 2026-04-14

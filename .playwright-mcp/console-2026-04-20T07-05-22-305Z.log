@@ -1,0 +1,3 @@
+[     793ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://dev.core.biznex.uz/admin/login:0
+[    5040ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://dev.api.biznex.uz/core/api/v1/admin/me:0
+[    6116ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://dev.api.biznex.uz/core/api/v1/admin/me:0

@@ -1,0 +1,15 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic [ref=e7]: B
+    - heading "Biznex" [level=1] [ref=e8]
+    - paragraph [ref=e9]: Restaurant
+  - generic [ref=e10]:
+    - paragraph [ref=e11]: Welcome to
+    - heading "Table 12" [level=2] [ref=e12]
+    - paragraph [ref=e13]: Xush kelibsiz
+  - button "View Menu & Order" [ref=e14]:
+    - generic [ref=e15]: View Menu & Order
+    - img [ref=e16]
+  - generic [ref=e18]:
+    - paragraph [ref=e19]: Scan the QR code at your table to start ordering
+    - paragraph [ref=e20]: © 2025 Biznex Restaurant

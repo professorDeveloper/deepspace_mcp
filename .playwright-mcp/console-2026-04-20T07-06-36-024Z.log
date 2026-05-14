@@ -1,0 +1,13 @@
+[ 7207804ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/admin/analytics/support-trend:0
+[ 7207804ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/admin/dashboard:0
+[ 7207805ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/admin/support/stats:0
+[ 7207806ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/admin/clients?page=0&size=100:0
+[ 7207807ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/admin/me:0
+[ 7207812ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://dev.api.biznex.uz/core/api/v1/admin/auth/refresh:0
+[ 7208190ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://dev.core.biznex.uz/admin/login:0
+[ 7601121ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/head-office/dashboard:0
+[ 7601125ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/head-office/branches?page=0&size=20:0
+[ 7601125ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/head-office/me:0
+[ 7601125ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://dev.api.biznex.uz/core/api/v1/head-office/organization:0
+[ 7601137ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://dev.api.biznex.uz/core/api/v1/head-office/auth/refresh:0
+[ 7601486ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://dev.core.biznex.uz/head-office/login:0

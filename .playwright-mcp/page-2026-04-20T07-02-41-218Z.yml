@@ -1,0 +1,37 @@
+- generic [ref=e2]:
+  - generic [ref=e41]:
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - generic [ref=e46]: B
+        - generic [ref=e47]:
+          - heading "BIZNEX Restaurant" [level=1] [ref=e48]
+          - paragraph [ref=e49]: Kassir Terminal - Professional POS System
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - text: 12:02:40
+        - paragraph [ref=e55]: 2026 M04 20, Mon
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - img [ref=e58]
+        - heading "Filialni tanlang" [level=2] [ref=e62]
+      - generic [ref=e63]:
+        - button "Sergeli restaurant Sergili 11 Hokimyat" [ref=e64]:
+          - img [ref=e66]
+          - paragraph [ref=e70]: Sergeli restaurant
+          - paragraph [ref=e71]:
+            - img [ref=e72]
+            - text: Sergili 11 Hokimyat
+        - button "Chilonzor Filiali Chilonzor Farxad Bazar" [ref=e75]:
+          - img [ref=e77]
+          - paragraph [ref=e81]: Chilonzor Filiali
+          - paragraph [ref=e82]:
+            - img [ref=e83]
+            - text: Chilonzor Farxad Bazar
+        - button "Third Branch Third Branch" [ref=e86]:
+          - img [ref=e88]
+          - paragraph [ref=e92]: Third Branch
+          - paragraph [ref=e93]:
+            - img [ref=e94]
+            - text: Third Branch
+  - region "Notifications alt+T"

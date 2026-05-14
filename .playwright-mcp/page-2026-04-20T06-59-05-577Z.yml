@@ -1,0 +1,219 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e8]: B
+          - generic [ref=e9]: Biznex
+        - navigation [ref=e10]:
+          - generic [ref=e11]:
+            - button "Dashboard" [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e18]: Dashboard
+            - button "Orders" [ref=e19]:
+              - img [ref=e20]
+              - generic [ref=e23]: Orders
+            - button "Kitchen" [ref=e24]:
+              - img [ref=e25]
+              - generic [ref=e27]: Kitchen
+            - button "Inventory" [ref=e28]:
+              - img [ref=e29]
+              - generic [ref=e33]: Inventory
+            - button "Inter-Store Transfer" [ref=e34]:
+              - img [ref=e35]
+              - generic [ref=e38]: Inter-Store Transfer
+            - button "Menu" [ref=e39]:
+              - img [ref=e40]
+              - generic [ref=e45]: Menu
+            - button "Finance" [ref=e46]:
+              - img [ref=e47]
+              - generic [ref=e49]: Finance
+            - button "Staff" [ref=e50]:
+              - img [ref=e51]
+              - generic [ref=e56]: Staff
+            - button "Tables" [active] [ref=e57]:
+              - img [ref=e58]
+              - generic [ref=e63]: Tables
+            - button "Reservations" [ref=e64]:
+              - img [ref=e65]
+              - generic [ref=e67]: Reservations
+            - button "Customers" [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e73]: Customers
+            - button "Integrations" [ref=e74]:
+              - img [ref=e75]
+              - generic [ref=e79]: Integrations
+            - button "Settings" [ref=e80]:
+              - img [ref=e81]
+              - generic [ref=e84]: Settings
+        - generic [ref=e86]: © 2026 Biznex
+      - generic [ref=e87]:
+        - banner [ref=e88]:
+          - button "Sergeli restaurant" [ref=e276]:
+            - generic [ref=e92]: Sergeli restaurant
+            - img
+          - generic [ref=e93]:
+            - link "Ilovalar" [ref=e94] [cursor=pointer]:
+              - /url: /
+              - img [ref=e95]
+            - button [ref=e100]:
+              - img [ref=e101]
+            - button "SU Sardor Umarov Branch Manager" [ref=e277]:
+              - generic [ref=e107]: SU
+              - generic [ref=e108]:
+                - generic [ref=e109]: Sardor Umarov
+                - generic [ref=e278]: Branch Manager
+              - img [ref=e110]
+        - generic [ref=e2338]:
+          - generic [ref=e2339]:
+            - button "Scroll right" [ref=e2340]:
+              - img [ref=e2341]
+            - tablist [ref=e2344]:
+              - tab "Pricing & Rules" [ref=e2345]:
+                - img
+                - generic [ref=e2346]: Pricing & Rules
+              - tab "Location Hierarchy" [ref=e2347]:
+                - img
+                - generic [ref=e2348]: Location Hierarchy
+              - tab "Table Management" [ref=e2349]:
+                - img
+                - generic [ref=e2350]: Table Management
+              - tab "Operations" [selected] [ref=e2351]:
+                - img
+                - generic [ref=e2352]: Operations
+              - tab "Real-time Status" [ref=e2353]:
+                - img
+                - generic [ref=e2354]: Real-time Status
+          - tabpanel "Operations" [ref=e2355]:
+            - generic [ref=e2356]:
+              - generic [ref=e2357]:
+                - generic [ref=e2358]:
+                  - generic [ref=e2360]:
+                    - heading "Table Operations" [level=2] [ref=e2361]
+                    - paragraph [ref=e2362]: Manage table assignments and guest service
+                  - generic [ref=e2363]:
+                    - generic [ref=e2364]:
+                      - generic [ref=e2365]: Available
+                      - generic [ref=e2366]: "5"
+                    - generic [ref=e2367]:
+                      - generic [ref=e2368]: Occupied
+                      - generic [ref=e2369]: "0"
+                    - generic [ref=e2370]:
+                      - generic [ref=e2371]: Active Servers
+                      - generic [ref=e2372]: "0"
+                    - generic [ref=e2373]:
+                      - generic [ref=e2374]: Total Revenue
+                      - generic [ref=e2375]: $0.00
+                - generic [ref=e2377]:
+                  - generic [ref=e2378]:
+                    - img [ref=e2379]
+                    - textbox "Search tables or locations..." [ref=e2382]
+                  - combobox [ref=e2383]:
+                    - generic: All Status
+                    - img
+                  - combobox [ref=e2384]:
+                    - generic: All Locations
+                    - img
+              - generic [ref=e2386]:
+                - generic [ref=e2387]:
+                  - generic [ref=e2388]:
+                    - generic [ref=e2389]:
+                      - img [ref=e2391]
+                      - generic [ref=e2393]:
+                        - generic [ref=e2394]: T-1
+                        - generic [ref=e2395]:
+                          - img [ref=e2396]
+                          - text: Rom
+                    - button [ref=e2399]:
+                      - img
+                  - generic [ref=e2400]:
+                    - img
+                    - text: Available
+                  - generic [ref=e2401]:
+                    - img [ref=e2402]
+                    - generic [ref=e2407]: 99 seats
+                  - button "Open Table" [ref=e2409]:
+                    - img
+                    - text: Open Table
+                - generic [ref=e2410]:
+                  - generic [ref=e2411]:
+                    - generic [ref=e2412]:
+                      - img [ref=e2414]
+                      - generic [ref=e2416]:
+                        - generic [ref=e2417]: T-1
+                        - generic [ref=e2418]:
+                          - img [ref=e2419]
+                          - text: Asosiy zal
+                    - button [ref=e2422]:
+                      - img
+                  - generic [ref=e2423]:
+                    - img
+                    - text: Available
+                  - generic [ref=e2424]:
+                    - img [ref=e2425]
+                    - generic [ref=e2430]: 4 seats
+                  - button "Open Table" [ref=e2432]:
+                    - img
+                    - text: Open Table
+                - generic [ref=e2433]:
+                  - generic [ref=e2434]:
+                    - generic [ref=e2435]:
+                      - img [ref=e2437]
+                      - generic [ref=e2438]:
+                        - generic [ref=e2439]: T-4
+                        - generic [ref=e2440]:
+                          - img [ref=e2441]
+                          - text: VIP xona
+                    - button [ref=e2444]:
+                      - img
+                  - generic [ref=e2445]:
+                    - img
+                    - text: Available
+                  - generic [ref=e2446]:
+                    - img [ref=e2447]
+                    - generic [ref=e2452]: 8 seats
+                  - button "Open Table" [ref=e2454]:
+                    - img
+                    - text: Open Table
+                - generic [ref=e2455]:
+                  - generic [ref=e2456]:
+                    - generic [ref=e2457]:
+                      - img [ref=e2459]
+                      - generic [ref=e2461]:
+                        - generic [ref=e2462]: T-2
+                        - generic [ref=e2463]:
+                          - img [ref=e2464]
+                          - text: Asosiy zal
+                    - button [ref=e2467]:
+                      - img
+                  - generic [ref=e2468]:
+                    - img
+                    - text: Available
+                  - generic [ref=e2469]:
+                    - img [ref=e2470]
+                    - generic [ref=e2475]: 6 seats
+                  - button "Open Table" [ref=e2477]:
+                    - img
+                    - text: Open Table
+                - generic [ref=e2478]:
+                  - generic [ref=e2479]:
+                    - generic [ref=e2480]:
+                      - img [ref=e2482]
+                      - generic [ref=e2484]:
+                        - generic [ref=e2485]: T-3
+                        - generic [ref=e2486]:
+                          - img [ref=e2487]
+                          - text: Asosiy zal
+                    - button [ref=e2490]:
+                      - img
+                  - generic [ref=e2491]:
+                    - img
+                    - text: Available
+                  - generic [ref=e2492]:
+                    - img [ref=e2493]
+                    - generic [ref=e2498]: 2 seats
+                  - button "Open Table" [ref=e2500]:
+                    - img
+                    - text: Open Table
+    - region "Notifications alt+T"
+  - generic [ref=e381]: 2026-04-14

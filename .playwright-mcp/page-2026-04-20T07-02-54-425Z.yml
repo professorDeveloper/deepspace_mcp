@@ -1,0 +1,35 @@
+- generic [ref=e2]:
+  - generic [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e102]: B
+        - generic [ref=e103]:
+          - heading "BIZNEX Restaurant" [level=1] [ref=e104]
+          - paragraph [ref=e105]: Kassir Terminal - Professional POS System
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - img [ref=e108]
+          - text: 12:02:53
+        - paragraph [ref=e111]: 2026 M04 20, Mon
+    - generic [ref=e112]:
+      - generic [ref=e114]:
+        - heading "Kim ishlamoqda?" [level=2] [ref=e115]
+        - generic [ref=e116]: (4 xodim)
+      - generic [ref=e119]:
+        - button "AT Aziz Toshmatov Ofitsiant" [ref=e120]:
+          - generic [ref=e122]: AT
+          - paragraph [ref=e123]: Aziz Toshmatov
+          - paragraph [ref=e124]: Ofitsiant
+        - button "DK Dilshod Karimov Kassir" [ref=e125]:
+          - generic [ref=e127]: DK
+          - paragraph [ref=e128]: Dilshod Karimov
+          - paragraph [ref=e129]: Kassir
+        - button "RE Rustam Ergashev Oshpaz" [ref=e130]:
+          - generic [ref=e132]: RE
+          - paragraph [ref=e133]: Rustam Ergashev
+          - paragraph [ref=e134]: Oshpaz
+        - button "SU Sardor Umarov Menejer" [ref=e135]:
+          - generic [ref=e137]: SU
+          - paragraph [ref=e138]: Sardor Umarov
+          - paragraph [ref=e139]: Menejer
+  - region "Notifications alt+T"

@@ -1,0 +1,163 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e8]: B
+          - generic [ref=e9]: Biznex
+        - navigation [ref=e10]:
+          - generic [ref=e11]:
+            - button "Dashboard" [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e18]: Dashboard
+            - button "Orders" [active] [ref=e19]:
+              - img [ref=e20]
+              - generic [ref=e23]: Orders
+            - button "Kitchen" [ref=e24]:
+              - img [ref=e25]
+              - generic [ref=e27]: Kitchen
+            - button "Inventory" [ref=e28]:
+              - img [ref=e29]
+              - generic [ref=e33]: Inventory
+            - button "Inter-Store Transfer" [ref=e34]:
+              - img [ref=e35]
+              - generic [ref=e38]: Inter-Store Transfer
+            - button "Menu" [ref=e39]:
+              - img [ref=e40]
+              - generic [ref=e45]: Menu
+            - button "Finance" [ref=e46]:
+              - img [ref=e47]
+              - generic [ref=e49]: Finance
+            - button "Staff" [ref=e50]:
+              - img [ref=e51]
+              - generic [ref=e56]: Staff
+            - button "Tables" [ref=e57]:
+              - img [ref=e58]
+              - generic [ref=e63]: Tables
+            - button "Reservations" [ref=e64]:
+              - img [ref=e65]
+              - generic [ref=e67]: Reservations
+            - button "Customers" [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e73]: Customers
+            - button "Integrations" [ref=e74]:
+              - img [ref=e75]
+              - generic [ref=e79]: Integrations
+            - button "Settings" [ref=e80]:
+              - img [ref=e81]
+              - generic [ref=e84]: Settings
+        - generic [ref=e86]: © 2026 Biznex
+      - generic [ref=e87]:
+        - banner [ref=e88]:
+          - button "Sergeli restaurant" [ref=e276]:
+            - generic [ref=e92]: Sergeli restaurant
+            - img
+          - generic [ref=e93]:
+            - link "Ilovalar" [ref=e94] [cursor=pointer]:
+              - /url: /
+              - img [ref=e95]
+            - button [ref=e100]:
+              - img [ref=e101]
+            - button "SU Sardor Umarov Branch Manager" [ref=e277]:
+              - generic [ref=e107]: SU
+              - generic [ref=e108]:
+                - generic [ref=e109]: Sardor Umarov
+                - generic [ref=e278]: Branch Manager
+              - img [ref=e110]
+        - generic [ref=e708]:
+          - generic [ref=e710]:
+            - heading "Orders & Delivery Management" [level=1] [ref=e711]
+            - paragraph [ref=e712]: Manage dine-in, delivery, and takeaway orders
+          - generic [ref=e715]:
+            - button "All Orders" [ref=e716]:
+              - generic [ref=e717]:
+                - img [ref=e718]
+                - generic [ref=e723]: All Orders
+            - button "Delivery Tracking" [ref=e724]:
+              - generic [ref=e725]:
+                - img [ref=e726]
+                - generic [ref=e731]: Delivery Tracking
+            - button "Delivery Settings" [ref=e732]:
+              - generic [ref=e733]:
+                - img [ref=e734]
+                - generic [ref=e737]: Delivery Settings
+          - generic [ref=e741]:
+            - generic [ref=e742]:
+              - heading "Orders & Sales" [level=1] [ref=e743]
+              - paragraph [ref=e744]: Buyurtmalarni boshqarish va sotuvlarni kuzatish
+            - generic [ref=e745]:
+              - generic [ref=e747]:
+                - generic [ref=e748]:
+                  - paragraph [ref=e749]: Bugungi Buyurtmalar
+                  - paragraph [ref=e750]: "0"
+                - img [ref=e752]
+              - generic [ref=e756]:
+                - generic [ref=e757]:
+                  - paragraph [ref=e758]: Bugungi Tushum
+                  - paragraph [ref=e759]: 0 so'm
+                - img [ref=e761]
+              - generic [ref=e764]:
+                - generic [ref=e765]:
+                  - paragraph [ref=e766]: O'rtacha Chek
+                  - paragraph [ref=e767]: 0 so'm
+                - img [ref=e769]
+              - generic [ref=e773]:
+                - generic [ref=e774]:
+                  - paragraph [ref=e775]: Faol Buyurtmalar
+                  - paragraph [ref=e776]: "0"
+                - img [ref=e778]
+              - button "Sotuv Analitikasi Hisobotlar" [ref=e781]:
+                - generic [ref=e782]:
+                  - generic [ref=e783]:
+                    - paragraph [ref=e784]: Sotuv Analitikasi
+                    - paragraph [ref=e785]: Hisobotlar
+                  - img [ref=e787]
+            - generic [ref=e789]:
+              - generic [ref=e791]:
+                - generic [ref=e793]:
+                  - img [ref=e794]
+                  - textbox "Buyurtma raqami, mijoz, telefon yoki stol..." [ref=e797]
+                - generic [ref=e799]:
+                  - img [ref=e800]
+                  - combobox [ref=e802]:
+                    - option "Bugun" [selected]
+                    - option "Kecha"
+                    - option "Bu hafta"
+                    - option "Bu oy"
+                - generic [ref=e804]:
+                  - img [ref=e805]
+                  - combobox [ref=e807]:
+                    - option "Barcha statuslar" [selected]
+                    - option "Yangi"
+                    - option "Tayyorlanmoqda"
+                    - option "Tayyor"
+                    - option "Yetkazildi"
+                    - option "Bekor qilindi"
+                - combobox [ref=e809]:
+                  - option "Barcha to'lovlar" [selected]
+                  - option "Naqd"
+                  - option "Karta"
+                  - option "Click"
+                  - option "Payme"
+                  - option "Qarz"
+              - paragraph [ref=e811]: 0 ta buyurtma topildi
+              - table [ref=e813]:
+                - rowgroup [ref=e814]:
+                  - row "Buyurtma Type Sana/Vaqt Mijoz Details Mahsulotlar Summa To'lov Status Amallar" [ref=e815]:
+                    - columnheader "Buyurtma" [ref=e816]
+                    - columnheader "Type" [ref=e817]
+                    - columnheader "Sana/Vaqt" [ref=e818]
+                    - columnheader "Mijoz" [ref=e819]
+                    - columnheader "Details" [ref=e820]
+                    - columnheader "Mahsulotlar" [ref=e821]
+                    - columnheader "Summa" [ref=e822]
+                    - columnheader "To'lov" [ref=e823]
+                    - columnheader "Status" [ref=e824]
+                    - columnheader "Amallar" [ref=e825]
+                - rowgroup
+              - generic [ref=e826]:
+                - img [ref=e827]
+                - heading "Buyurtmalar topilmadi" [level=3] [ref=e830]
+                - paragraph [ref=e831]: Qidiruv yoki filterlarni o'zgartiring
+    - region "Notifications alt+T"
+  - generic [ref=e381]: "1"

@@ -1,0 +1,86 @@
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - heading "Biznex Restaurant System" [level=1] [ref=e6]
+    - paragraph [ref=e7]: Tizimni tanlang / Select Your System
+  - generic [ref=e8]:
+    - link "Biznex Admin Platform boshqaruv tizimi Platform Management & Analytics" [ref=e9] [cursor=pointer]:
+      - /url: /admin/
+      - generic [ref=e10]:
+        - img [ref=e12]
+        - generic [ref=e16]:
+          - heading "Biznex Admin" [level=2] [ref=e17]
+          - paragraph [ref=e18]: Platform boshqaruv tizimi
+          - paragraph [ref=e19]: Platform Management & Analytics
+    - link "Head Office (HQ) Bosh ofis boshqaruv paneli Multi-Branch Restaurant Management" [ref=e20] [cursor=pointer]:
+      - /url: /head-office/
+      - generic [ref=e21]:
+        - img [ref=e23]
+        - generic [ref=e27]:
+          - heading "Head Office (HQ)" [level=2] [ref=e28]
+          - paragraph [ref=e29]: Bosh ofis boshqaruv paneli
+          - paragraph [ref=e30]: Multi-Branch Restaurant Management
+  - generic [ref=e31]:
+    - link "Back Office Boshqaruv paneli va hisobotlar Back Office Management Dashboard & Reports" [ref=e32] [cursor=pointer]:
+      - /url: /back-office/
+      - generic [ref=e33]:
+        - img [ref=e35]
+        - heading "Back Office" [level=2] [ref=e40]
+        - paragraph [ref=e41]: Boshqaruv paneli va hisobotlar
+        - generic [ref=e42]:
+          - paragraph [ref=e43]: Back Office
+          - paragraph [ref=e44]: Management Dashboard & Reports
+    - link "Kassir Terminali POS sistemasi va buyurtmalarni boshqarish Cashier Terminal POS System & Order Management" [ref=e45] [cursor=pointer]:
+      - /url: /pos/
+      - generic [ref=e46]:
+        - img [ref=e48]
+        - heading "Kassir Terminali" [level=2] [ref=e50]
+        - paragraph [ref=e51]: POS sistemasi va buyurtmalarni boshqarish
+        - generic [ref=e52]:
+          - paragraph [ref=e53]: Cashier Terminal
+          - paragraph [ref=e54]: POS System & Order Management
+    - link "Kitchen Display Oshxona displey tizimi Kitchen Display System KDS & Order Management" [ref=e55] [cursor=pointer]:
+      - /url: /kds/
+      - generic [ref=e56]:
+        - img [ref=e58]
+        - heading "Kitchen Display" [level=2] [ref=e60]
+        - paragraph [ref=e61]: Oshxona displey tizimi
+        - generic [ref=e62]:
+          - paragraph [ref=e63]: Kitchen Display System
+          - paragraph [ref=e64]: KDS & Order Management
+    - link "Self Order Kiosk O'zi buyurtma berish tizimi Self Order Kiosk Customer Self-Service System" [ref=e65] [cursor=pointer]:
+      - /url: /kiosk/
+      - generic [ref=e66]:
+        - img [ref=e68]
+        - heading "Self Order Kiosk" [level=2] [ref=e70]
+        - paragraph [ref=e71]: O'zi buyurtma berish tizimi
+        - generic [ref=e72]:
+          - paragraph [ref=e73]: Self Order Kiosk
+          - paragraph [ref=e74]: Customer Self-Service System
+    - link "Delivery System Yetkazib berish tizimi Delivery System Order Delivery Management" [ref=e75] [cursor=pointer]:
+      - /url: /delivery/
+      - generic [ref=e76]:
+        - img [ref=e78]
+        - heading "Delivery System" [level=2] [ref=e83]
+        - paragraph [ref=e84]: Yetkazib berish tizimi
+        - generic [ref=e85]:
+          - paragraph [ref=e86]: Delivery System
+          - paragraph [ref=e87]: Order Delivery Management
+    - link "Customer Display Mijoz ko'rish displeyi Customer Facing Display POS Customer Screen" [ref=e88] [cursor=pointer]:
+      - /url: /cfd/
+      - generic [ref=e89]:
+        - img [ref=e91]
+        - heading "Customer Display" [level=2] [ref=e94]
+        - paragraph [ref=e95]: Mijoz ko'rish displeyi
+        - generic [ref=e96]:
+          - paragraph [ref=e97]: Customer Facing Display
+          - paragraph [ref=e98]: POS Customer Screen
+    - link "Online Menu Mobil QR buyurtma berish Online Menu & Table Service Mobile QR Ordering" [ref=e99] [cursor=pointer]:
+      - /url: /menu/
+      - generic [ref=e100]:
+        - img [ref=e102]
+        - heading "Online Menu" [level=2] [ref=e105]
+        - paragraph [ref=e106]: Mobil QR buyurtma berish
+        - generic [ref=e107]:
+          - paragraph [ref=e108]: Online Menu & Table Service
+          - paragraph [ref=e109]: Mobile QR Ordering
+  - paragraph [ref=e111]: © 2026 Biznex Restaurant Management System

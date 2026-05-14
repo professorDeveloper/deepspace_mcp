@@ -1,0 +1,221 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e8]: B
+          - generic [ref=e9]: Biznex
+        - navigation [ref=e10]:
+          - generic [ref=e11]:
+            - button "Dashboard" [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e18]: Dashboard
+            - button "Orders" [ref=e19]:
+              - img [ref=e20]
+              - generic [ref=e23]: Orders
+            - button "Kitchen" [ref=e24]:
+              - img [ref=e25]
+              - generic [ref=e27]: Kitchen
+            - button "Inventory" [ref=e28]:
+              - img [ref=e29]
+              - generic [ref=e33]: Inventory
+            - button "Inter-Store Transfer" [ref=e34]:
+              - img [ref=e35]
+              - generic [ref=e38]: Inter-Store Transfer
+            - button "Menu" [ref=e39]:
+              - img [ref=e40]
+              - generic [ref=e45]: Menu
+            - button "Finance" [ref=e46]:
+              - img [ref=e47]
+              - generic [ref=e49]: Finance
+            - button "Staff" [ref=e50]:
+              - img [ref=e51]
+              - generic [ref=e56]: Staff
+            - button "Tables" [ref=e57]:
+              - img [ref=e58]
+              - generic [ref=e63]: Tables
+            - button "Reservations" [ref=e64]:
+              - img [ref=e65]
+              - generic [ref=e67]: Reservations
+            - button "Customers" [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e73]: Customers
+            - button "Integrations" [ref=e74]:
+              - img [ref=e75]
+              - generic [ref=e79]: Integrations
+            - button "Settings" [active] [ref=e80]:
+              - img [ref=e81]
+              - generic [ref=e84]: Settings
+        - generic [ref=e86]: © 2026 Biznex
+      - generic [ref=e87]:
+        - banner [ref=e88]:
+          - button "Sergeli restaurant" [ref=e276]:
+            - generic [ref=e92]: Sergeli restaurant
+            - img
+          - generic [ref=e93]:
+            - link "Ilovalar" [ref=e94] [cursor=pointer]:
+              - /url: /
+              - img [ref=e95]
+            - button [ref=e100]:
+              - img [ref=e101]
+            - button "SU Sardor Umarov Branch Manager" [ref=e277]:
+              - generic [ref=e107]: SU
+              - generic [ref=e108]:
+                - generic [ref=e109]: Sardor Umarov
+                - generic [ref=e278]: Branch Manager
+              - img [ref=e110]
+        - generic [ref=e3338]:
+          - generic [ref=e3339]:
+            - generic [ref=e3340]:
+              - img [ref=e3341]
+              - heading "Sozlamalar" [level=1] [ref=e3344]
+            - paragraph [ref=e3345]: Tizim sozlamalarini boshqaring
+          - generic [ref=e3346]:
+            - tablist [ref=e3349]:
+              - tab "General" [selected] [ref=e3350]:
+                - img
+                - generic [ref=e3351]: General
+              - tab "Payment" [ref=e3352]:
+                - img
+                - generic [ref=e3353]: Payment
+              - tab "Tax" [ref=e3354]:
+                - img
+                - generic [ref=e3355]: Tax
+              - tab "Orders" [ref=e3356]:
+                - img
+                - generic [ref=e3357]: Orders
+              - tab "Delivery" [ref=e3358]:
+                - img
+                - generic [ref=e3359]: Delivery
+              - tab "Printing" [ref=e3360]:
+                - img
+                - generic [ref=e3361]: Printing
+              - tab "Notifications" [ref=e3362]:
+                - img
+                - generic [ref=e3363]: Notifications
+              - tab "Security" [ref=e3364]:
+                - img
+                - generic [ref=e3365]: Security
+            - tabpanel "General" [ref=e3366]:
+              - generic [ref=e3367]:
+                - generic [ref=e3368]:
+                  - generic [ref=e3369]:
+                    - heading "Umumiy Sozlamalar" [level=3] [ref=e3370]:
+                      - img [ref=e3371]
+                      - text: Umumiy Sozlamalar
+                    - paragraph [ref=e3375]: Restaurant asosiy ma'lumotlari va sozlamalari
+                  - button "Barchasini Saqlash" [ref=e3376]:
+                    - img
+                    - text: Barchasini Saqlash
+                - generic [ref=e3377]:
+                  - generic [ref=e3378]:
+                    - generic [ref=e3379]:
+                      - heading "Ish Vaqtlari" [level=4] [ref=e3380]
+                      - paragraph [ref=e3381]: Haftalik ochilish vaqtlari
+                    - generic [ref=e3382]:
+                      - img
+                      - text: 7/7 kun ochiq
+                  - generic [ref=e3383]:
+                    - generic [ref=e3384]:
+                      - generic [ref=e3386] [cursor=pointer]:
+                        - checkbox "Dushanba" [checked] [ref=e3387]
+                        - generic [ref=e3388]: Dushanba
+                      - textbox [ref=e3389]: 09:00
+                      - generic [ref=e3390]: —
+                      - textbox [ref=e3391]: 23:00
+                      - button "Barchaga nusxalash" [ref=e3392]
+                    - generic [ref=e3393]:
+                      - generic [ref=e3395] [cursor=pointer]:
+                        - checkbox "Seshanba" [checked] [ref=e3396]
+                        - generic [ref=e3397]: Seshanba
+                      - textbox [ref=e3398]: 09:00
+                      - generic [ref=e3399]: —
+                      - textbox [ref=e3400]: 23:00
+                      - button "Barchaga nusxalash" [ref=e3401]
+                    - generic [ref=e3402]:
+                      - generic [ref=e3404] [cursor=pointer]:
+                        - checkbox "Chorshanba" [checked] [ref=e3405]
+                        - generic [ref=e3406]: Chorshanba
+                      - textbox [ref=e3407]: 09:00
+                      - generic [ref=e3408]: —
+                      - textbox [ref=e3409]: 23:00
+                      - button "Barchaga nusxalash" [ref=e3410]
+                    - generic [ref=e3411]:
+                      - generic [ref=e3413] [cursor=pointer]:
+                        - checkbox "Payshanba" [checked] [ref=e3414]
+                        - generic [ref=e3415]: Payshanba
+                      - textbox [ref=e3416]: 09:00
+                      - generic [ref=e3417]: —
+                      - textbox [ref=e3418]: 23:00
+                      - button "Barchaga nusxalash" [ref=e3419]
+                    - generic [ref=e3420]:
+                      - generic [ref=e3422] [cursor=pointer]:
+                        - checkbox "Juma" [checked] [ref=e3423]
+                        - generic [ref=e3424]: Juma
+                      - textbox [ref=e3425]: 09:00
+                      - generic [ref=e3426]: —
+                      - textbox [ref=e3427]: 23:00
+                      - button "Barchaga nusxalash" [ref=e3428]
+                    - generic [ref=e3429]:
+                      - generic [ref=e3431] [cursor=pointer]:
+                        - checkbox "Shanba" [checked] [ref=e3432]
+                        - generic [ref=e3433]: Shanba
+                      - textbox [ref=e3434]: 10:00
+                      - generic [ref=e3435]: —
+                      - textbox [ref=e3436]: 02:00
+                      - button "Barchaga nusxalash" [ref=e3437]
+                    - generic [ref=e3438]:
+                      - generic [ref=e3440] [cursor=pointer]:
+                        - checkbox "Yakshanba" [checked] [ref=e3441]
+                        - generic [ref=e3442]: Yakshanba
+                      - textbox [ref=e3443]: 10:00
+                      - generic [ref=e3444]: —
+                      - textbox [ref=e3445]: 02:00
+                      - button "Barchaga nusxalash" [ref=e3446]
+                  - paragraph [ref=e3448]:
+                    - img [ref=e3449]
+                    - strong [ref=e3451]: "Eslatma:"
+                    - text: "Tun yarim oshi oshgan vaqtlar uchun keyingi kunga o'tadi (masalan: 23:00 - 02:00)."
+                - generic [ref=e3452]:
+                  - heading "Mintaqaviy Sozlamalar" [level=4] [ref=e3453]
+                  - generic [ref=e3454]:
+                    - generic [ref=e3455]:
+                      - text: Valyuta
+                      - combobox [ref=e3456]:
+                        - option "UZS - O'zbek so'mi" [selected]
+                        - option "USD - Dollar"
+                        - option "EUR - Euro"
+                        - option "RUB - Rubl"
+                    - generic [ref=e3457]:
+                      - text: Vaqt mintaqasi
+                      - combobox [ref=e3458]:
+                        - option "Asia/Tashkent (GMT+5)" [selected]
+                        - option "Asia/Samarkand (GMT+5)"
+                        - option "Asia/Dubai (GMT+4)"
+                        - option "Europe/Moscow (GMT+3)"
+                    - generic [ref=e3459]:
+                      - text: Til (Language)
+                      - combobox [ref=e3460]:
+                        - option "O'zbek" [selected]
+                        - option "Русский"
+                        - option "English"
+                    - generic [ref=e3461]:
+                      - text: Sana Formati
+                      - combobox [ref=e3462]:
+                        - option "DD/MM/YYYY (17/01/2026)" [selected]
+                        - option "MM/DD/YYYY (01/17/2026)"
+                        - option "YYYY-MM-DD (2026-01-17)"
+                    - generic [ref=e3463]:
+                      - text: Vaqt Formati
+                      - combobox [ref=e3464]:
+                        - option "24 soatlik (15:30)" [selected]
+                        - option "12 soatlik (3:30 PM)"
+          - generic [ref=e3465]:
+            - button "Oldingi" [ref=e3466]:
+              - img [ref=e3467]
+              - text: Oldingi
+            - button "Keyingi" [ref=e3469]:
+              - text: Keyingi
+              - img [ref=e3470]
+    - region "Notifications alt+T"
+  - generic [ref=e381]: 2026-04-14

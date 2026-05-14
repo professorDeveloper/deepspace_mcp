@@ -1,0 +1,142 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - complementary [ref=e4]:
+        - generic [ref=e6]:
+          - generic [ref=e8]: B
+          - generic [ref=e9]: Biznex
+        - navigation [ref=e10]:
+          - generic [ref=e11]:
+            - button "Dashboard" [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e18]: Dashboard
+            - button "Orders" [ref=e19]:
+              - img [ref=e20]
+              - generic [ref=e23]: Orders
+            - button "Kitchen" [ref=e24]:
+              - img [ref=e25]
+              - generic [ref=e27]: Kitchen
+            - button "Inventory" [ref=e28]:
+              - img [ref=e29]
+              - generic [ref=e33]: Inventory
+            - button "Inter-Store Transfer" [ref=e34]:
+              - img [ref=e35]
+              - generic [ref=e38]: Inter-Store Transfer
+            - button "Menu" [ref=e39]:
+              - img [ref=e40]
+              - generic [ref=e45]: Menu
+            - button "Finance" [ref=e46]:
+              - img [ref=e47]
+              - generic [ref=e49]: Finance
+            - button "Staff" [ref=e50]:
+              - img [ref=e51]
+              - generic [ref=e56]: Staff
+            - button "Tables" [ref=e57]:
+              - img [ref=e58]
+              - generic [ref=e63]: Tables
+            - button "Reservations" [active] [ref=e64]:
+              - img [ref=e65]
+              - generic [ref=e67]: Reservations
+            - button "Customers" [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e73]: Customers
+            - button "Integrations" [ref=e74]:
+              - img [ref=e75]
+              - generic [ref=e79]: Integrations
+            - button "Settings" [ref=e80]:
+              - img [ref=e81]
+              - generic [ref=e84]: Settings
+        - generic [ref=e86]: © 2026 Biznex
+      - generic [ref=e87]:
+        - banner [ref=e88]:
+          - button "Sergeli restaurant" [ref=e276]:
+            - generic [ref=e92]: Sergeli restaurant
+            - img
+          - generic [ref=e93]:
+            - link "Ilovalar" [ref=e94] [cursor=pointer]:
+              - /url: /
+              - img [ref=e95]
+            - button [ref=e100]:
+              - img [ref=e101]
+            - button "SU Sardor Umarov Branch Manager" [ref=e277]:
+              - generic [ref=e107]: SU
+              - generic [ref=e108]:
+                - generic [ref=e109]: Sardor Umarov
+                - generic [ref=e278]: Branch Manager
+              - img [ref=e110]
+        - generic [ref=e2501]:
+          - generic [ref=e2502]:
+            - generic [ref=e2503]:
+              - heading "Rezervatsiyalar" [level=1] [ref=e2504]
+              - paragraph [ref=e2505]: Stol rezervatsiyalarini boshqarish
+            - button "Yangi rezervatsiya" [ref=e2506]:
+              - img [ref=e2507]
+              - generic [ref=e2508]: Yangi rezervatsiya
+          - generic [ref=e2509]:
+            - generic [ref=e2511]:
+              - generic [ref=e2512]:
+                - paragraph [ref=e2513]: Jami
+                - paragraph [ref=e2514]: "0"
+              - img [ref=e2516]
+            - generic [ref=e2519]:
+              - generic [ref=e2520]:
+                - paragraph [ref=e2521]: Bugun
+                - paragraph [ref=e2522]: "0"
+              - img [ref=e2524]
+            - generic [ref=e2528]:
+              - generic [ref=e2529]:
+                - paragraph [ref=e2530]: Kutilmoqda
+                - paragraph [ref=e2531]: "0"
+              - img [ref=e2533]
+            - generic [ref=e2536]:
+              - generic [ref=e2537]:
+                - paragraph [ref=e2538]: Tasdiqlangan
+                - paragraph [ref=e2539]: "0"
+              - img [ref=e2541]
+            - generic [ref=e2545]:
+              - generic [ref=e2546]:
+                - paragraph [ref=e2547]: Depozit
+                - paragraph [ref=e2548]: 0 UZS
+              - img [ref=e2550]
+          - generic [ref=e2553]:
+            - generic [ref=e2554]:
+              - img [ref=e2555]
+              - textbox "Qidirish (ism, telefon, ID)..." [ref=e2558]
+            - generic [ref=e2559]:
+              - img [ref=e2560]
+              - combobox [ref=e2562]:
+                - option "Barcha statuslar" [selected]
+                - option "Kutilmoqda"
+                - option "Tasdiqlangan"
+                - option "Keldi"
+                - option "Tugallangan"
+                - option "Bekor qilingan"
+                - option "Kelmadi"
+              - img
+            - generic [ref=e2563]:
+              - img [ref=e2564]
+              - combobox [ref=e2566]:
+                - option "Barcha sanalar" [selected]
+                - option "Bugun"
+                - option "Ertaga"
+                - option "Bu hafta"
+              - img
+          - table [ref=e2569]:
+            - rowgroup [ref=e2570]:
+              - row "ID / Mijoz Aloqa Sana / Vaqt Mehmonlar Stollar Status Depozit Harakatlar" [ref=e2571]:
+                - columnheader "ID / Mijoz" [ref=e2572]
+                - columnheader "Aloqa" [ref=e2573]
+                - columnheader "Sana / Vaqt" [ref=e2574]
+                - columnheader "Mehmonlar" [ref=e2575]
+                - columnheader "Stollar" [ref=e2576]
+                - columnheader "Status" [ref=e2577]
+                - columnheader "Depozit" [ref=e2578]
+                - columnheader "Harakatlar" [ref=e2579]
+            - rowgroup [ref=e2580]:
+              - row "Rezervatsiyalar topilmadi" [ref=e2581]:
+                - cell "Rezervatsiyalar topilmadi" [ref=e2582]:
+                  - generic [ref=e2583]:
+                    - img [ref=e2584]
+                    - paragraph [ref=e2586]: Rezervatsiyalar topilmadi
+    - region "Notifications alt+T"
+  - generic [ref=e381]: 2026-04-14

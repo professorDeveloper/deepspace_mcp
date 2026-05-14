@@ -1,0 +1,52 @@
+- generic [ref=e45]:
+  - generic [ref=e46]:
+    - button "Orqaga" [ref=e47]:
+      - img [ref=e48]
+      - text: Orqaga
+    - heading "Ichkarida" [level=1] [ref=e50]
+    - button "Savatcha" [ref=e51]:
+      - img [ref=e52]
+      - text: Savatcha
+  - generic [ref=e57]:
+    - button "Burgerlar" [ref=e58]
+    - button "Ichimliklar" [ref=e59]
+    - button "Garnirlar" [ref=e60]
+    - button "Desertlar" [ref=e61]
+    - button "Kombolar" [ref=e62]
+  - generic [ref=e64]:
+    - generic [ref=e65] [cursor=pointer]:
+      - generic [ref=e66]:
+        - img "Klassik Burger" [ref=e67]
+        - generic [ref=e68]: Popular
+      - generic [ref=e69]:
+        - heading "Klassik Burger" [level=3] [ref=e70]
+        - paragraph [ref=e71]: Mol go'shti, pomidor, salat, piyoz
+        - generic [ref=e72]:
+          - generic [ref=e73]: 35,000 UZS
+          - img [ref=e75]
+    - generic [ref=e76] [cursor=pointer]:
+      - generic [ref=e77]:
+        - img "Cheezburger" [ref=e78]
+        - generic [ref=e79]: Popular
+      - generic [ref=e80]:
+        - heading "Cheezburger" [level=3] [ref=e81]
+        - paragraph [ref=e82]: Mol go'shti, pishloq, pomidor, salat
+        - generic [ref=e83]:
+          - generic [ref=e84]: 40,000 UZS
+          - img [ref=e86]
+    - generic [ref=e87] [cursor=pointer]:
+      - img "Tovuq Burger" [ref=e89]
+      - generic [ref=e90]:
+        - heading "Tovuq Burger" [level=3] [ref=e91]
+        - paragraph [ref=e92]: Tovuq go'shti, mayonez, salat
+        - generic [ref=e93]:
+          - generic [ref=e94]: 32,000 UZS
+          - img [ref=e96]
+    - generic [ref=e97]:
+      - generic [ref=e98]:
+        - img "Achchiq Burger" [ref=e99]
+        - generic [ref=e101]: Sotilgan
+      - generic [ref=e102]:
+        - heading "Achchiq Burger" [level=3] [ref=e103]
+        - paragraph [ref=e104]: Achchiq sous bilan mol go'shti
+        - generic [ref=e106]: 38,000 UZS

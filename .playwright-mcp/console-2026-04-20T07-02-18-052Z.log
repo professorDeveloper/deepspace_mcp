@@ -1,0 +1,4 @@
+[     860ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://dev.core.biznex.uz/pos/login:0
+[   21654ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://dev.api.biznex.uz/core/api/v1/pos/sessions/active:0
+[   22738ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://dev.api.biznex.uz/core/api/v1/pos/sessions/active:0
+[   45660ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ https://dev.core.biznex.uz/pos/:0

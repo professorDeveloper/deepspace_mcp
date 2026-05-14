@@ -1,0 +1,231 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e43]:
+      - complementary [ref=e44]:
+        - generic [ref=e46]:
+          - generic [ref=e48]: B
+          - generic [ref=e49]: Biznex
+        - navigation [ref=e50]:
+          - generic [ref=e51]:
+            - button "Dashboard" [ref=e52]:
+              - img [ref=e53]
+              - generic [ref=e58]: Dashboard
+            - button "Orders" [ref=e59]:
+              - img [ref=e60]
+              - generic [ref=e63]: Orders
+            - button "Kitchen" [ref=e64]:
+              - img [ref=e65]
+              - generic [ref=e67]: Kitchen
+            - button "Inventory" [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e73]: Inventory
+            - button "Inter-Store Transfer" [ref=e74]:
+              - img [ref=e75]
+              - generic [ref=e78]: Inter-Store Transfer
+            - button "Menu" [ref=e79]:
+              - img [ref=e80]
+              - generic [ref=e85]: Menu
+            - button "Finance" [ref=e86]:
+              - img [ref=e87]
+              - generic [ref=e89]: Finance
+            - button "Staff" [ref=e90]:
+              - img [ref=e91]
+              - generic [ref=e96]: Staff
+            - button "Tables" [ref=e97]:
+              - img [ref=e98]
+              - generic [ref=e103]: Tables
+            - button "Reservations" [ref=e104]:
+              - img [ref=e105]
+              - generic [ref=e107]: Reservations
+            - button "Customers" [ref=e108]:
+              - img [ref=e109]
+              - generic [ref=e113]: Customers
+            - button "Integrations" [ref=e114]:
+              - img [ref=e115]
+              - generic [ref=e119]: Integrations
+            - button "Settings" [ref=e120]:
+              - img [ref=e121]
+              - generic [ref=e124]: Settings
+        - generic [ref=e126]: © 2026 Biznex
+      - generic [ref=e127]:
+        - banner [ref=e128]:
+          - button "Sergeli restaurant" [ref=e130]:
+            - generic [ref=e132]: Sergeli restaurant
+            - img
+          - generic [ref=e133]:
+            - link "Ilovalar" [ref=e134] [cursor=pointer]:
+              - /url: /
+              - img [ref=e135]
+            - button [ref=e140]:
+              - img [ref=e141]
+            - button "SU Sardor Umarov Branch Manager" [ref=e145]:
+              - generic [ref=e147]: SU
+              - generic [ref=e148]:
+                - generic [ref=e149]: Sardor Umarov
+                - generic [ref=e150]: Branch Manager
+              - img [ref=e151]
+        - generic [ref=e154]:
+          - generic [ref=e156]:
+            - heading "Dashboard" [level=1] [ref=e157]
+            - paragraph [ref=e158]: Real-time overview of your restaurant performance
+          - generic [ref=e159]:
+            - generic [ref=e161]:
+              - generic [ref=e162]:
+                - paragraph [ref=e163]: Today's Revenue
+                - generic [ref=e164]:
+                  - heading "0" [level=3] [ref=e165]
+                  - generic [ref=e166]: UZS
+              - img [ref=e168]
+            - generic [ref=e171]:
+              - generic [ref=e172]:
+                - paragraph [ref=e173]: Active Orders
+                - heading "0" [level=3] [ref=e175]
+              - img [ref=e177]
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - paragraph [ref=e183]: Today's Orders
+                - heading "0" [level=3] [ref=e185]
+              - img [ref=e187]
+            - generic [ref=e193]:
+              - generic [ref=e194]:
+                - paragraph [ref=e195]: Average Check
+                - generic [ref=e196]:
+                  - heading "0" [level=3] [ref=e197]
+                  - generic [ref=e198]: UZS
+              - img [ref=e200]
+          - generic [ref=e203]:
+            - generic [ref=e204]:
+              - heading "Revenue Trend - Last 7 Days" [level=3] [ref=e206]
+              - application [ref=e209]:
+                - generic [ref=e222]:
+                  - generic [ref=e225]: Sat
+                  - generic [ref=e226]:
+                    - generic [ref=e228]: "0"
+                    - generic [ref=e230]: "70000"
+                    - generic [ref=e232]: "140000"
+                    - generic [ref=e234]: "210000"
+                    - generic [ref=e236]: "280000"
+            - generic [ref=e237]:
+              - heading "Hourly Sales - Today" [level=3] [ref=e239]
+              - application [ref=e242]
+            - generic [ref=e248]:
+              - heading "Payment Methods Breakdown" [level=3] [ref=e250]
+              - application [ref=e253]
+            - generic [ref=e254]:
+              - heading "Category Performance" [level=3] [ref=e256]
+              - application [ref=e259]
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - generic [ref=e267]:
+                - heading "Tables Overview" [level=3] [ref=e268]
+                - img [ref=e270]
+              - generic [ref=e275]:
+                - generic [ref=e276]:
+                  - generic [ref=e277]: Total
+                  - generic [ref=e278]: "5"
+                - generic [ref=e279]:
+                  - generic [ref=e280]: Occupied
+                  - generic [ref=e281]: "0"
+                - generic [ref=e282]:
+                  - generic [ref=e283]: Available
+                  - generic [ref=e284]: "5"
+              - generic [ref=e288]: Reserved (0)
+            - generic [ref=e289]:
+              - generic [ref=e290]:
+                - heading "Kitchen Queue" [level=3] [ref=e291]
+                - img [ref=e293]
+              - generic [ref=e295]:
+                - generic [ref=e296]:
+                  - generic [ref=e297]: Pending
+                  - generic [ref=e298]: "0"
+                - generic [ref=e299]:
+                  - generic [ref=e300]: In Progress
+                  - generic [ref=e301]: "0"
+                - generic [ref=e302]:
+                  - generic [ref=e303]: Ready
+                  - generic [ref=e304]: "0"
+              - generic [ref=e305]:
+                - img [ref=e306]
+                - generic [ref=e309]:
+                  - text: "Total:"
+                  - generic [ref=e310]: 0 items
+            - generic [ref=e311]:
+              - generic [ref=e312]:
+                - heading "Active Staff" [level=3] [ref=e313]
+                - img [ref=e315]
+              - generic [ref=e319]:
+                - generic [ref=e323]:
+                  - paragraph [ref=e324]: Aziz Toshmatov
+                  - paragraph [ref=e325]: WAITER
+                - generic [ref=e329]:
+                  - paragraph [ref=e330]: Dilshod Karimov
+                  - paragraph [ref=e331]: CASHIER
+                - generic [ref=e335]:
+                  - paragraph [ref=e336]: Rustam Ergashev
+                  - paragraph [ref=e337]: COOK
+                - generic [ref=e341]:
+                  - paragraph [ref=e342]: Sardor Umarov
+                  - paragraph [ref=e343]: MANAGER
+              - generic [ref=e347]: "On Shift: 4"
+            - generic [ref=e348]:
+              - generic [ref=e349]:
+                - generic [ref=e350]:
+                  - heading "Low Stock Alerts" [level=3] [ref=e351]
+                  - generic [ref=e352]: "2"
+                - img [ref=e354]
+              - generic [ref=e356]:
+                - generic [ref=e358]:
+                  - generic [ref=e359]:
+                    - paragraph [ref=e360]: Non kukunlari
+                    - paragraph [ref=e361]: BAKERY
+                  - generic [ref=e362]:
+                    - paragraph [ref=e363]: 0 KILOGRAM
+                    - text: Critical!
+                - generic [ref=e365]:
+                  - generic [ref=e366]:
+                    - paragraph [ref=e367]: Guruch (dev-zira)
+                    - paragraph [ref=e368]: GRAINS
+                  - generic [ref=e369]:
+                    - paragraph [ref=e370]: 50 KILOGRAM
+                    - text: Critical!
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - generic [ref=e373]:
+                - img [ref=e375]
+                - heading "Top Selling Dishes" [level=3] [ref=e378]
+              - paragraph [ref=e380]: No sales data yet
+            - generic [ref=e381]:
+              - generic [ref=e382]:
+                - img [ref=e384]
+                - heading "Recent Orders Activity Feed" [level=3] [ref=e386]
+              - paragraph [ref=e388]: No recent orders
+            - generic [ref=e389]:
+              - generic [ref=e390]:
+                - img [ref=e392]
+                - heading "Top Staff by Sales" [level=3] [ref=e396]
+              - paragraph [ref=e398]: No staff data yet
+          - generic [ref=e399]:
+            - heading "Quick Actions" [level=2] [ref=e400]
+            - generic [ref=e401]:
+              - button "New Order" [ref=e402]:
+                - generic [ref=e403]:
+                  - img
+                - generic [ref=e404]: New Order
+              - button "Reserve Table" [ref=e405]:
+                - generic [ref=e406]:
+                  - img
+                - generic [ref=e407]: Reserve Table
+              - button "Print Receipt" [ref=e408]:
+                - generic [ref=e409]:
+                  - img
+                - generic [ref=e410]: Print Receipt
+              - button "View Reports" [ref=e411]:
+                - generic [ref=e412]:
+                  - img
+                - generic [ref=e413]: View Reports
+              - button "Add Stock" [ref=e414]:
+                - generic [ref=e415]:
+                  - img
+                - generic [ref=e416]: Add Stock
+    - region "Notifications alt+T"
+  - generic [ref=e417]: "0"

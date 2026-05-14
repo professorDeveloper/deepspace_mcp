@@ -1,0 +1,52 @@
+- generic [ref=e2]:
+  - generic [ref=e97]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e102]: B
+        - generic [ref=e103]:
+          - heading "BIZNEX Restaurant" [level=1] [ref=e104]
+          - paragraph [ref=e105]: Kassir Terminal - Professional POS System
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - img [ref=e108]
+          - text: 12:03:08
+        - paragraph [ref=e111]: 2026 M04 20, Mon
+    - generic [ref=e112]:
+      - generic [ref=e114]:
+        - generic [ref=e140]:
+          - generic [ref=e141]: DK
+          - generic [ref=e143]: ✓
+        - heading "Dilshod Karimov" [level=2] [ref=e144]
+        - paragraph [ref=e146]: Kassir
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e149]: "Telefon:"
+            - generic [ref=e150]: "+998901112233"
+          - generic [ref=e151]:
+            - generic [ref=e152]: "Holat:"
+            - generic [ref=e153]: Faol
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - heading "PIN-kodni kiriting" [level=3] [ref=e154]
+          - paragraph [ref=e155]: Kirish uchun 4 raqamli PIN-kodni yozing
+        - textbox "••••" [ref=e158]
+        - generic [ref=e159]:
+          - button "1" [ref=e160]
+          - button "2" [ref=e161]
+          - button "3" [ref=e162]
+          - button "4" [ref=e163]
+          - button "5" [ref=e164]
+          - button "6" [ref=e165]
+          - button "7" [ref=e166]
+          - button "8" [ref=e167]
+          - button "9" [ref=e168]
+          - button "C" [disabled] [ref=e169]
+          - button "0" [ref=e170]
+          - button "⌫" [disabled] [ref=e171]
+        - generic [ref=e173] [cursor=pointer]:
+          - checkbox "Meni eslab qolish (24 soat)" [ref=e174]
+          - generic [ref=e175]: Meni eslab qolish (24 soat)
+        - button "Orqaga" [ref=e176]:
+          - img
+          - text: Orqaga
+  - region "Notifications alt+T"

@@ -1,0 +1,15 @@
+- generic [ref=e20]:
+  - generic [ref=e21]:
+    - button "Orqaga" [ref=e22]:
+      - img [ref=e23]
+      - text: Orqaga
+    - heading "Buyurtma turini tanlang" [level=1] [ref=e25]
+  - generic [ref=e27]:
+    - generic [ref=e29] [cursor=pointer]:
+      - img [ref=e31]
+      - heading "Ichkarida iste'mol qilish" [level=2] [ref=e35]
+      - paragraph [ref=e36]: Restoranda ovqatlanish
+    - generic [ref=e38] [cursor=pointer]:
+      - img [ref=e40]
+      - heading "Olib ketish" [level=2] [ref=e43]
+      - paragraph [ref=e44]: Uyga olib ketish
